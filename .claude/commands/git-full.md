@@ -12,7 +12,7 @@ Tum degisiklikleri stage, commit ve push et. Adimlar:
 7. Degisiklikleri analiz edip anlamli bir commit mesaji yaz:
    - Task ile ilgiliyse: `feat(TASK-XXX): aciklama`
    - Genel ise: `chore/docs/fix: aciklama`
-   - Co-Authored-By satirini ekle
+   - Co-Authored-By ya da başka attribution satırı EKLEME
 8. `git push` ile push et
 9. Son commit'leri goster ve kisa ozet ver
 

@@ -252,7 +252,7 @@ Tum degisiklikleri stage, commit ve push et:
 4. Bitmis IN_PROGRESS task varsa → COMPLETED yap, dashboard guncelle, CHANGELOG'a ekle
 5. .env dosyalarinin stage'lenmediginden emin ol
 6. Dosyalari stage et (.env, credentials haric)
-7. Commit mesaji yaz: `feat(TASK-XXX): aciklama` + Co-Authored-By
+7. Commit mesaji yaz: `feat(TASK-XXX): aciklama` (attribution satırı ekleme)
 8. `git push` ile push et
 9. Son commit'leri goster
 
